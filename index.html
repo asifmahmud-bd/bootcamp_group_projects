@@ -33,6 +33,7 @@
 
     /* Accent */
     --color-star: #ffc71e;           /* rating star */
+    --container-page: 77rem;   /* 1232px, the content width in the Figma file */
   }
 
   /* Base: Body/Root global */
@@ -56,73 +57,40 @@
 
   <!-- ===== Header / Navigation ===== -->
 
-<header class="w-full bg-[#FFF9F6] px-8 md:px-12 lg:px-16 py-6">
-  <div class="mx-auto flex max-w-[1920px] h-[105px] items-center justify-between">
+<header class="mx-[calc(50%-50vw)] bg-brand-light">
+  <div class="max-w-page mx-auto px-6 py-6 lg:py-10 flex flex-wrap items-center justify-between gap-y-4">
 
     <!-- Logo -->
-    <a href="#" class="flex items-center gap-1 text-[42px] font-bold tracking-tight text-[#2D1B14]">
-      <span class="text-[40px]">▣</span>
+    <a href="#" class="flex items-center gap-1 text-2xl font-extrabold text-brand">
+      <span aria-hidden="true">▣</span>
       <span>Dwello</span>
     </a>
 
     <!-- Navigation -->
-    <nav class="hidden lg:block">
-      <ul class="flex items-center gap-16 xl:gap-24">
-        <li>
-          <a href="#" class="text-[28px] font-semibold text-[#2D1B14] hover:text-[#98745F] transition">
-            Home
-          </a>
-        </li>
-        <li>
-          <a href="#services" class="text-[28px] font-semibold text-[#2D1B14] hover:text-[#98745F] transition">
-            Service
-          </a>
-        </li>
-        <li>
-          <a href="#residences" class="text-[28px] font-semibold text-[#2D1B14] hover:text-[#98745F] transition">
-            Agents
-          </a>
-        </li>
-        <li>
-          <a href="#contact" class="text-[28px] font-semibold text-[#2D1B14] hover:text-[#98745F] transition">
-            Contact
-          </a>
-        </li>
+    <nav aria-label="Main" class="order-last w-full lg:order-none lg:w-auto">
+      <ul class="flex justify-between text-base sm:justify-center sm:gap-12 lg:gap-16 lg:text-lg font-bold text-brand">
+        <li><a href="#" class="hover:opacity-70">Home</a></li>
+        <li><a href="#services" class="hover:opacity-70">Service</a></li>
+        <li><a href="#residences" class="hover:opacity-70">Agents</a></li>
+        <li><a href="#contact" class="hover:opacity-70">Contact</a></li>
       </ul>
     </nav>
 
-    <!-- Right Actions -->
-    <div class="flex items-center gap-8 lg:gap-12">
-
-      <!-- Search Icon -->
-      <button type="button" aria-label="Search" class="text-[#2D1B14] hover:text-[#98745F]">
-        <svg xmlns="http://www.w3.org/2000/svg"
-          width="38" height="38" viewBox="0 0 24 24"
-          fill="none" stroke="currentColor"
-          stroke-width="2.5" stroke-linecap="round">
-          <circle cx="11" cy="11" r="7.5"/>
-          <path d="m20 20-4-4"/>
+    <!-- Actions -->
+    <div class="flex items-center gap-4 lg:gap-8">
+      <button type="button" aria-label="Search" class="text-brand hover:opacity-70">
+        <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
         </svg>
       </button>
-
-      <!-- Account Icon -->
-      <button type="button" aria-label="Account" class="text-[#2D1B14] hover:text-[#98745F]">
-        <svg xmlns="http://www.w3.org/2000/svg"
-          width="36" height="38" viewBox="0 0 24 24"
-          fill="none" stroke="currentColor"
-          stroke-width="2.5" stroke-linecap="round">
-          <circle cx="12" cy="7" r="3.5"/>
-          <path d="M5 21v-2a7 7 0 0 1 14 0v2"/>
+      <button type="button" aria-label="Account" class="text-brand hover:opacity-70">
+        <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="7" r="4"/><path d="M4 22a8 8 0 0 1 16 0"/>
         </svg>
       </button>
-
-      <!-- Sign Up Button -->
-      <a href="#signup"
-        class="rounded-xl bg-[#2D1B14] px-10 py-5 text-[25px] font-semibold text-white hover:bg-[#51372B] transition">
-        Sign up
-      </a>
-
+      <a href="#signup" class="rounded-lg bg-brand px-5 py-3 lg:px-[29px] lg:py-[14px] text-base font-semibold leading-5 text-white hover:opacity-90">Sign up</a>
     </div>
+
   </div>
 </header>
 
@@ -130,13 +98,13 @@
 
 <!-- ===== Hero ===== -->
 <section id="hero" class="bg-brand-light mx-[calc(50%-50vw)]">
-  <div class="relative max-w-page mx-auto px-6 grid gap-4 md:grid-cols-2 md:min-h-[582px]">
+  <div class="relative max-w-page mx-auto px-6 pt-6 pb-20 md:py-0 grid gap-4 md:grid-cols-2 md:min-h-[582px]">
     <div class="relative z-10 flex flex-col justify-center gap-4">
-      <h1 class="text-[clamp(44px,6vw,68px)] font-extrabold text-brand leading-none ">Find Your Dream Home</h1>
-      <p class="leading-6 max-w-[350px]">Explore our curated selection of exquisite properties meticulously tailored to your unique dream home vision</p>
-     <a href="#" class="self-start mt-4 rounded-lg bg-brand px-13 py-[18px] text-lg font-semibold leading-none text-white hover:opacity-90">Sign up</a>
+      <h1 class="max-w-[520px] text-[clamp(44px,6vw,68px)] font-extrabold leading-none text-brand">Find Your Dream Home</h1>
+      <p class="max-w-[413px] text-base md:text-lg font-bold leading-[1.6] text-text-body">Explore our curated selection of exquisite properties meticulously tailored to your unique dream home vision</p>
+      <a href="#" class="self-start mt-4 rounded-lg bg-brand px-13 py-[18px] text-lg font-semibold leading-none text-white hover:opacity-90">Sign up</a>
     </div>
-      <img class="w-full mt-8 md:mt-0 md:absolute md:z-1 md:right-0 md:top-[10px] md:w-[65%] md:max-w-[700px]" src="assets/images/hero-house.png" alt="Modern multi-storey house">
+    <img class="-my-12 w-full md:my-0 md:absolute md:z-1 md:right-0 md:top-[10px] md:w-[55%] lg:w-[65%] md:max-w-[700px]" src="assets/images/hero-house.png" alt="Modern multi-storey house with glass balconies">
   </div>
 </section>
 
@@ -187,33 +155,37 @@
   </form>
 </section>
 
-    <!-- ===== About + stats ===== -->
-    <section id="about" class="grid grid-cols-1 items-center gap-10 md:grid-cols-2">
-      <img src="./assets/images/about-house-exterior.jpg" alt="Luxury home exterior, side view" class="h-full w-full rounded-xl object-cover">
 
-      <div class="text-(--color-text)">
-        <h2 class="text-3xl font-bold">We Help You To Find Your Dream Home</h2>
-        <p class="mt-4">
-          From cozy cottages to luxurious estates, our dedicated team guides you through every step
-          of the journey, ensuring your dream home becomes a reality.
-        </p>
+<!-- ===== About + stats ===== -->
+<section id="about" class="py-16 md:py-24 lg:pt-36">
+  <div class="max-w-page mx-auto px-6 grid items-center gap-10 md:grid-cols-2 md:gap-12 lg:gap-20">
+    <img src="assets/images/about-house-exterior.jpg" alt="Modern two-storey house with a lit terrace at dusk"
+         class="aspect-[595/416] w-full rounded-[18px] object-cover">
 
-        <ul class="mt-8 grid grid-cols-3 gap-4 text-center">
-          <li>
-            <strong class="block text-2xl font-bold">8K+</strong>
-            <span class="mt-1 block">Houses Available</span>
-          </li>
-          <li>
-            <strong class="block text-2xl font-bold">6K+</strong>
-            <span class="mt-1 block">Houses Sold</span>
-          </li>
-          <li>
-            <strong class="block text-2xl font-bold">2K+</strong>
-            <span class="mt-1 block">Trusted Agents</span>
-          </li>
-        </ul>
-      </div>
-    </section>
+    <div>
+      <h2 class="max-w-[514px] text-3xl md:text-[40px] font-extrabold leading-[1.4] text-text">We Help You To Find Your Dream Home</h2>
+      <p class="mt-6 max-w-[514px] text-base md:text-lg font-bold leading-[1.6] text-text-body">
+        From cozy cottages to luxurious estates, our dedicated team guides you through every step
+        of the journey, ensuring your dream home becomes a reality.
+      </p>
+
+      <dl class="mt-10 flex flex-wrap gap-x-12 gap-y-6 text-text-body">
+        <div class="flex flex-col-reverse">
+          <dt class="text-lg font-semibold">Houses Available</dt>
+          <dd class="text-5xl font-bold leading-tight">8K+</dd>
+        </div>
+        <div class="flex flex-col-reverse">
+          <dt class="text-lg font-semibold">Houses Sold</dt>
+          <dd class="text-5xl font-bold leading-tight">6K+</dd>
+        </div>
+        <div class="flex flex-col-reverse">
+          <dt class="text-lg font-semibold">Trusted Agents</dt>
+          <dd class="text-5xl font-bold leading-tight">2K+</dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+</section>
 
     <!-- ===== Why Choose Us ===== -->
     <section id="services" class="w-full min-h-[450px] bg-white px-6 py-20">
@@ -327,79 +299,70 @@
     </section>
 
 
-     <!-- ===== Popular Residences ===== -->
-     <section id="residences" class="grid grid-cols-1 gap-2 md:grid-cols-3">
-          <h2 class="font-bold md:col-span-3">Our Popular Residences</h2>
-          <article class="grid grid-cols-1 md:grid-cols-2 flex flex-wrap justify-items-center rounded-xl bg-[var(--color-brand-soft)]">
-               <img src="./assets/images/residence-san-francisco.png" class="w-full col-span-full rounded-t-xl"
-                    alt="House in San Francisco">
-               <p class="md:col-span-2 flex items-center gap-2 pt-3 text-2xl">
-                    <img src="./assets/images/icon-location.png" class="h-6 w-6" alt=""> San Francisco, California
-               </p>
-               <ul class="col-span-full flex items-center gap-2 pt-3 text-(--color-text-muted)">
-                    <li class="flex items-center gap-2">
-                         <img src="./assets/images/icon-rooms.png" class="h-6 w-6 bg-(--color-brand-light)" alt="">
-                         4 Rooms
-                    </li>
-                    <li class="flex items-center gap-2">
-                         <img src="./assets/images/icon-size.png" class="h-6 w-6 bg-(--color-brand-light)" alt="">
-                         3,500 sq ft
-                    </li>
-               </ul>
-               <div class="col-span-full flex w-full flex-wrap items-center justify-between gap-3 p-4">
-                    <a href="#" class="flex h-9 w-22 shrink-0 items-center justify-center rounded-xl bg-[var(--color-brand)] text-sm text-white">
-                         Sign up
-                    </a>
-                    <p class="min-w-0 text-xl text-[var(--color-text-soft)] sm:text-3xl">$2,500,000</p>
-               </div>
-          </article>
+<!-- ===== Popular Residences ===== -->
+<section id="residences" class="py-16 md:py-24">
+  <div class="max-w-page mx-auto px-6">
+    <h2 class="mb-12 md:mb-16 text-center text-3xl md:text-[40px] font-extrabold leading-[1.4] text-text">Our Popular Residences</h2>
 
-          <article class="grid grid-cols-1 md:grid-cols-2 flex flex-wrap justify-items-center rounded-xl bg-[var(--color-brand-soft)]">
-               <img src="./assets/images/residence-beverly-hills.png" class="w-full col-span-full rounded-t-xl" alt="House in Beverly Hills">
-               <p class="md:col-span-2 flex items-center gap-2 pt-3 text-2xl">
-                    <img src="./assets/images/icon-location.png" class="h-6 w-6" alt="">Beverly Hills, California
-               </p>
-               <ul class="col-span-full flex items-center pt-3 gap-2 text-(--color-text-muted)">
-                    <li class="flex items-center gap-2">
-                         <img src="./assets/images/icon-rooms.png" class="h-6 w-6 bg-(--color-brand-light)" alt="">
-                         3 Rooms
-                    </li>
-                    <li class="flex items-center gap-2">
-                         <img src="./assets/images/icon-size.png" class="h-6 w-6 bg-(--color-brand-light)" alt="">
-                         1,500 sq ft
-                    </li>
-               </ul>
-               <div class="col-span-full flex w-full flex-wrap items-center justify-between gap-3 p-4">
-                    <a href="#" class="flex h-9 w-22 shrink-0 items-center justify-center rounded-xl bg-[var(--color-brand)] text-sm text-white">
-                         Sign up
-                    </a>
-                    <p class="min-w-0 text-xl text-[var(--color-text-soft)] sm:text-3xl">$850,000</p>
-               </div>
-          </article>
+    <div class="mx-auto grid max-w-[420px] gap-8 md:max-w-none md:grid-cols-2 lg:grid-cols-3 lg:gap-[60px]">
 
-          <article class="grid grid-cols-1 md:grid-cols-2 flex flex-wrap justify-items-center rounded-xl bg-[var(--color-brand-soft)]">
-               <img src="./assets/images/residence-palo-alto.png" class="w-full col-span-full rounded-t-xl" alt="House in Palo Alto">
-               <p class="md:col-span-2 flex items-center gap-2 pt-3 text-2xl">
-                    <img src="./assets/images/icon-location.png" class="h-6 w-6" alt=""> Palo Alto, California
-               </p>
-               <ul class="col-span-full flex items-center pt-3 gap-2 text-(--color-text-muted)">
-                    <li class="flex items-center gap-2">
-                         <img src="./assets/images/icon-rooms.png" class="h-6 w-6 bg-(--color-brand-light)" alt="">
-                         6 Rooms
-                    </li>
-                    <li class="flex items-center gap-2">
-                         <img src="./assets/images/icon-size.png" class="h-6 w-6 bg-(--color-brand-light)" alt="">
-                         4,000 sq ft
-                    </li>
-               </ul>
-               <div class="col-span-full flex w-full flex-wrap items-center justify-between gap-3 p-4">
-                    <a href="#" class="flex h-9 w-22 shrink-0 items-center justify-center rounded-xl bg-[var(--color-brand)] text-sm text-white">
-                         Sign up
-                    </a>
-                    <p class="min-w-0 text-xl text-[var(--color-text-soft)] sm:text-3xl">$3,700,000</p>
-               </div>
-          </article>
-     </section>
+      <article class="flex flex-col overflow-hidden rounded-[18px] bg-brand-soft shadow-[0_10px_30px_rgba(43,27,18,0.12)]">
+        <img src="assets/images/residence-san-francisco.png" alt="Modern white villa with a pool in San Francisco" class="h-[300px] w-full object-cover md:h-[356px]">
+        <div class="flex flex-1 flex-col gap-6 p-5">
+          <h3 class="flex items-center gap-2 text-xl font-bold text-text">
+            <img src="assets/images/icon-location.png" alt="" class="size-6">
+            San Francisco, California
+          </h3>
+          <ul class="flex flex-wrap gap-x-10 gap-y-2 text-lg font-semibold text-text-body">
+            <li class="flex items-center gap-2"><img src="assets/images/icon-rooms.png" alt="" class="size-6 rounded bg-white">4 Rooms</li>
+            <li class="flex items-center gap-2"><img src="assets/images/icon-size.png" alt="" class="size-6 rounded bg-white">3,500 sq ft</li>
+          </ul>
+          <div class="mt-auto flex items-center justify-between gap-4">
+            <a href="#" class="rounded-lg bg-brand px-5 py-3 text-sm font-semibold leading-none text-white hover:opacity-90">Sign up</a>
+            <p class="text-[22px] font-bold text-text-body">$2,500,000</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="flex flex-col overflow-hidden rounded-[18px] bg-brand-soft shadow-[0_10px_30px_rgba(43,27,18,0.12)]">
+        <img src="assets/images/residence-beverly-hills.png" alt="Two-storey house with a pool in Beverly Hills" class="h-[300px] w-full object-cover md:h-[356px]">
+        <div class="flex flex-1 flex-col gap-6 p-5">
+          <h3 class="flex items-center gap-2 text-xl font-bold text-text">
+            <img src="assets/images/icon-location.png" alt="" class="size-6">
+            Beverly Hills, California
+          </h3>
+          <ul class="flex flex-wrap gap-x-10 gap-y-2 text-lg font-semibold text-text-body">
+            <li class="flex items-center gap-2"><img src="assets/images/icon-rooms.png" alt="" class="size-6 rounded bg-white">3 Rooms</li>
+            <li class="flex items-center gap-2"><img src="assets/images/icon-size.png" alt="" class="size-6 rounded bg-white">1,500 sq ft</li>
+          </ul>
+          <div class="mt-auto flex items-center justify-between gap-4">
+            <a href="#" class="rounded-lg bg-brand px-5 py-3 text-sm font-semibold leading-none text-white hover:opacity-90">Sign up</a>
+            <p class="text-[22px] font-bold text-text-body">$850,000</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="flex flex-col overflow-hidden rounded-[18px] bg-brand-soft shadow-[0_10px_30px_rgba(43,27,18,0.12)]">
+        <img src="assets/images/residence-palo-alto.png" alt="Three-storey house with a pool in Palo Alto" class="h-[300px] w-full object-cover md:h-[356px]">
+        <div class="flex flex-1 flex-col gap-6 p-5">
+          <h3 class="flex items-center gap-2 text-xl font-bold text-text">
+            <img src="assets/images/icon-location.png" alt="" class="size-6">
+            Palo Alto, California
+          </h3>
+          <ul class="flex flex-wrap gap-x-10 gap-y-2 text-lg font-semibold text-text-body">
+            <li class="flex items-center gap-2"><img src="assets/images/icon-rooms.png" alt="" class="size-6 rounded bg-white">6 Rooms</li>
+            <li class="flex items-center gap-2"><img src="assets/images/icon-size.png" alt="" class="size-6 rounded bg-white">4,000 sq ft</li>
+          </ul>
+          <div class="mt-auto flex items-center justify-between gap-4">
+            <a href="#" class="rounded-lg bg-brand px-5 py-3 text-sm font-semibold leading-none text-white hover:opacity-90">Sign up</a>
+            <p class="text-[22px] font-bold text-text-body">$3,700,000</p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
 
 <!-- ===== Testimonials ===== -->
 <section id="testimonials" class="mx-[calc(50%-50vw)] bg-brand-light py-18">
@@ -408,7 +371,7 @@
       What People Say About Dwello
     </h2>
 
-    <div class="mx-auto grid max-w-[420px] gap-10 md:max-w-none md:grid-cols-3 md:gap-[43px]">
+    <div class="mx-auto grid max-w-[420px] gap-10 md:max-w-none md:grid-cols-2 lg:grid-cols-3 lg:gap-[43px]">
 
       <article class="overflow-hidden rounded-[18px] bg-brand-soft pb-8">
         <img class="h-[169px] w-full object-cover" src="assets/images/testimonial-cover-sarah.jpg" alt="">
@@ -436,7 +399,7 @@
             <h3 class="text-xl font-bold text-text">Michael Rodriguez</h3>
             <p class="text-base font-semibold text-text">San Diego</p>
           </div>
-          <p class="ml-auto self-end flex items-center gap-1 rounded bg-white px-1.5 py-0.5 text-base font-semibold text-text"
+          <p class="ml-auto self-end flex shrink-0 items-center gap-1 rounded bg-white px-1.5 py-0.5 text-base font-semibold text-text"
              aria-label="Rating: 4.5 out of 5">
             <span class="text-xl leading-none text-star" aria-hidden="true">★</span>4.5
           </p>
@@ -514,51 +477,74 @@
 
   </main>
 
-  <!-- ===== Footer ===== -->
-  <footer id="footer" class="w-full grid grid-cols-1 gap-2 p-2 md:grid-cols-5 items-start bg-(--color-brand-soft) text-(--color-text)">
-    <div>
-      <a href="#"><img src="./assets/images/logo.png" alt="Dwello"/></a>
-      <p class="mt-2 text-(--color-text-muted)">Bringing you closer to your dream home, one click at a time.</p>
+<!-- ===== Footer ===== -->
+<footer id="footer" class="mx-[calc(50%-50vw)] bg-brand-soft">
+  <div class="max-w-page mx-auto px-6 pt-16 pb-20 lg:pt-20 lg:pb-28 grid grid-cols-2 gap-x-8 gap-y-12 md:grid-cols-4 lg:grid-cols-[1fr_repeat(4,auto)] lg:gap-x-20">
+
+    <!-- Brand -->
+    <div class="col-span-2 md:col-span-4 lg:col-span-1">
+      <a href="#" class="flex items-center gap-1 text-2xl font-extrabold text-brand">
+        <span aria-hidden="true">▣</span>
+        <span>Dwello</span>
+      </a>
+      <p class="mt-8 max-w-[220px] text-lg font-bold leading-[1.3] text-text-body">Bringing you closer to your dream home, one click at a time.</p>
     </div>
 
-    <nav aria-label="About" class="space-y-2">
-      <h4 class="text-xl">About</h4>
-      <ul class="text-(--color-text-muted)">
-        <li><a href="#">Our Story</a></li>
-        <li><a href="#">Careers</a></li>
-        <li><a href="#">Our Team</a></li>
-        <li><a href="#">Resources</a></li>
+    <nav aria-label="About">
+      <h2 class="mb-8 text-[22px] font-bold text-text">About</h2>
+      <ul class="grid gap-6 lg:gap-8 text-lg font-bold text-text-body">
+        <li><a href="#" class="hover:text-brand">Our Story</a></li>
+        <li><a href="#" class="hover:text-brand">Careers</a></li>
+        <li><a href="#" class="hover:text-brand">Our Team</a></li>
+        <li><a href="#" class="hover:text-brand">Resources</a></li>
       </ul>
     </nav>
 
-    <nav aria-label="Support" class="space-y-2">
-      <h4 class=" text-xl">Support</h4>
-      <ul class="text-(--color-text-muted)">
-        <li><a href="#">FAQ</a></li>
-        <li><a href="#">Contact Us</a></li>
-        <li><a href="#">Help Center</a></li>
-        <li><a href="#">Terms of Service</a></li>
+    <nav aria-label="Support">
+      <h2 class="mb-8 text-[22px] font-bold text-text">Support</h2>
+      <ul class="grid gap-6 lg:gap-8 text-lg font-bold text-text-body">
+        <li><a href="#" class="hover:text-brand">FAQ</a></li>
+        <li><a href="#" class="hover:text-brand">Contact Us</a></li>
+        <li><a href="#" class="hover:text-brand">Help Center</a></li>
+        <li><a href="#" class="hover:text-brand">Terms of Service</a></li>
       </ul>
     </nav>
 
-    <nav aria-label="Find Us" class="space-y-2">
-      <h4 class=" text-xl">Find Us</h4>
-      <ul class="text-(--color-text-muted)">
-        <li><a href="#">Events</a></li>
-        <li><a href="#">Locations</a></li>
-        <li><a href="#">Newsletter</a></li>
+    <nav aria-label="Find Us">
+      <h2 class="mb-8 text-[22px] font-bold text-text">Find Us</h2>
+      <ul class="grid gap-6 lg:gap-8 text-lg font-bold text-text-body">
+        <li><a href="#" class="hover:text-brand">Events</a></li>
+        <li><a href="#" class="hover:text-brand">Locations</a></li>
+        <li><a href="#" class="hover:text-brand">Newsletter</a></li>
       </ul>
     </nav>
 
-    <nav aria-label="Our Social" class="space-y-2">
-      <h4 class=" text-xl">Our Social</h4>
-      <ul class="text-(--color-text-muted)">
-        <li class="flex"><img src="./assets/images/icon-instagram.png" alt="" /><a href="#">Instagram</a></li>
-        <li class="flex"><img src="./assets/images/icon-facebook.png" alt="" /><a href="#">Facebook</a></li>
-        <li class="flex"><img src="./assets/images/icon-twitterx.png" alt="" /><a href="#">Twitter (x)</a></li>
+    <nav aria-label="Our Social">
+      <h2 class="mb-8 text-[22px] font-bold text-text">Our Social</h2>
+      <ul class="grid gap-6 lg:gap-8 text-lg font-bold text-text-body">
+        <li>
+          <a href="#" class="flex items-center gap-4 hover:text-brand">
+            <svg class="size-7 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg>
+            Instagram
+          </a>
+        </li>
+        <li>
+          <a href="#" class="flex items-center gap-4 hover:text-brand">
+            <svg class="size-7 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M15.5 8H14a2 2 0 0 0-2 2v11M9.5 13h5.5"/></svg>
+            Facebook
+          </a>
+        </li>
+        <li>
+          <a href="#" class="flex items-center gap-4 hover:text-brand">
+            <svg class="size-7 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m7.5 7.5 9 9M16.5 7.5l-9 9"/></svg>
+            Twitter (X)
+          </a>
+        </li>
       </ul>
     </nav>
-  </footer>
+
+  </div>
+</footer>
 
 </body>
 
