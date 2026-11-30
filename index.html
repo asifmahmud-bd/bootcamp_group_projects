@@ -477,51 +477,74 @@
 
   </main>
 
-  <!-- ===== Footer ===== -->
-  <footer id="footer" class="w-full grid grid-cols-1 gap-2 p-2 md:grid-cols-5 items-start bg-(--color-brand-soft) text-(--color-text)">
-    <div>
-      <a href="#"><img src="./assets/images/logo.png" alt="Dwello"/></a>
-      <p class="mt-2 text-(--color-text-muted)">Bringing you closer to your dream home, one click at a time.</p>
+<!-- ===== Footer ===== -->
+<footer id="footer" class="mx-[calc(50%-50vw)] bg-brand-soft">
+  <div class="max-w-page mx-auto px-6 pt-16 pb-20 lg:pt-20 lg:pb-28 grid grid-cols-2 gap-x-8 gap-y-12 md:grid-cols-4 lg:grid-cols-[1fr_repeat(4,auto)] lg:gap-x-20">
+
+    <!-- Brand -->
+    <div class="col-span-2 md:col-span-4 lg:col-span-1">
+      <a href="#" class="flex items-center gap-1 text-2xl font-extrabold text-brand">
+        <span aria-hidden="true">▣</span>
+        <span>Dwello</span>
+      </a>
+      <p class="mt-8 max-w-[220px] text-lg font-bold leading-[1.3] text-text-body">Bringing you closer to your dream home, one click at a time.</p>
     </div>
 
-    <nav aria-label="About" class="space-y-2">
-      <h4 class="text-xl">About</h4>
-      <ul class="text-(--color-text-muted)">
-        <li><a href="#">Our Story</a></li>
-        <li><a href="#">Careers</a></li>
-        <li><a href="#">Our Team</a></li>
-        <li><a href="#">Resources</a></li>
+    <nav aria-label="About">
+      <h2 class="mb-8 text-[22px] font-bold text-text">About</h2>
+      <ul class="grid gap-6 lg:gap-8 text-lg font-bold text-text-body">
+        <li><a href="#" class="hover:text-brand">Our Story</a></li>
+        <li><a href="#" class="hover:text-brand">Careers</a></li>
+        <li><a href="#" class="hover:text-brand">Our Team</a></li>
+        <li><a href="#" class="hover:text-brand">Resources</a></li>
       </ul>
     </nav>
 
-    <nav aria-label="Support" class="space-y-2">
-      <h4 class=" text-xl">Support</h4>
-      <ul class="text-(--color-text-muted)">
-        <li><a href="#">FAQ</a></li>
-        <li><a href="#">Contact Us</a></li>
-        <li><a href="#">Help Center</a></li>
-        <li><a href="#">Terms of Service</a></li>
+    <nav aria-label="Support">
+      <h2 class="mb-8 text-[22px] font-bold text-text">Support</h2>
+      <ul class="grid gap-6 lg:gap-8 text-lg font-bold text-text-body">
+        <li><a href="#" class="hover:text-brand">FAQ</a></li>
+        <li><a href="#" class="hover:text-brand">Contact Us</a></li>
+        <li><a href="#" class="hover:text-brand">Help Center</a></li>
+        <li><a href="#" class="hover:text-brand">Terms of Service</a></li>
       </ul>
     </nav>
 
-    <nav aria-label="Find Us" class="space-y-2">
-      <h4 class=" text-xl">Find Us</h4>
-      <ul class="text-(--color-text-muted)">
-        <li><a href="#">Events</a></li>
-        <li><a href="#">Locations</a></li>
-        <li><a href="#">Newsletter</a></li>
+    <nav aria-label="Find Us">
+      <h2 class="mb-8 text-[22px] font-bold text-text">Find Us</h2>
+      <ul class="grid gap-6 lg:gap-8 text-lg font-bold text-text-body">
+        <li><a href="#" class="hover:text-brand">Events</a></li>
+        <li><a href="#" class="hover:text-brand">Locations</a></li>
+        <li><a href="#" class="hover:text-brand">Newsletter</a></li>
       </ul>
     </nav>
 
-    <nav aria-label="Our Social" class="space-y-2">
-      <h4 class=" text-xl">Our Social</h4>
-      <ul class="text-(--color-text-muted)">
-        <li class="flex"><img src="./assets/images/icon-instagram.png" alt="" /><a href="#">Instagram</a></li>
-        <li class="flex"><img src="./assets/images/icon-facebook.png" alt="" /><a href="#">Facebook</a></li>
-        <li class="flex"><img src="./assets/images/icon-twitterx.png" alt="" /><a href="#">Twitter (x)</a></li>
+    <nav aria-label="Our Social">
+      <h2 class="mb-8 text-[22px] font-bold text-text">Our Social</h2>
+      <ul class="grid gap-6 lg:gap-8 text-lg font-bold text-text-body">
+        <li>
+          <a href="#" class="flex items-center gap-4 hover:text-brand">
+            <svg class="size-7 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg>
+            Instagram
+          </a>
+        </li>
+        <li>
+          <a href="#" class="flex items-center gap-4 hover:text-brand">
+            <svg class="size-7 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M15.5 8H14a2 2 0 0 0-2 2v11M9.5 13h5.5"/></svg>
+            Facebook
+          </a>
+        </li>
+        <li>
+          <a href="#" class="flex items-center gap-4 hover:text-brand">
+            <svg class="size-7 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m7.5 7.5 9 9M16.5 7.5l-9 9"/></svg>
+            Twitter (X)
+          </a>
+        </li>
       </ul>
     </nav>
-  </footer>
+
+  </div>
+</footer>
 
 </body>
 
