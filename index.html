@@ -55,20 +55,76 @@
 <body>
 
   <!-- ===== Header / Navigation ===== -->
-  <header id="header">
-    <a href="#">Dwello</a>
-    <nav>
-      <ul>
-        <li><a href="#">Home</a></li>
-        <li><a href="#services">Service</a></li>
-        <li><a href="#residences">Agents</a></li>
-        <li><a href="#contact">Contact</a></li>
+
+<header class="w-full bg-[#FFF9F6] px-8 md:px-12 lg:px-16 py-6">
+  <div class="mx-auto flex max-w-[1920px] h-[105px] items-center justify-between">
+
+    <!-- Logo -->
+    <a href="#" class="flex items-center gap-1 text-[42px] font-bold tracking-tight text-[#2D1B14]">
+      <span class="text-[40px]">▣</span>
+      <span>Dwello</span>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="hidden lg:block">
+      <ul class="flex items-center gap-16 xl:gap-24">
+        <li>
+          <a href="#" class="text-[28px] font-semibold text-[#2D1B14] hover:text-[#98745F] transition">
+            Home
+          </a>
+        </li>
+        <li>
+          <a href="#services" class="text-[28px] font-semibold text-[#2D1B14] hover:text-[#98745F] transition">
+            Service
+          </a>
+        </li>
+        <li>
+          <a href="#residences" class="text-[28px] font-semibold text-[#2D1B14] hover:text-[#98745F] transition">
+            Agents
+          </a>
+        </li>
+        <li>
+          <a href="#contact" class="text-[28px] font-semibold text-[#2D1B14] hover:text-[#98745F] transition">
+            Contact
+          </a>
+        </li>
       </ul>
     </nav>
-    <button type="button" aria-label="Search">Search</button>
-    <button type="button" aria-label="Account">Account</button>
-    <a href="#">Sign up</a>
-  </header>
+
+    <!-- Right Actions -->
+    <div class="flex items-center gap-8 lg:gap-12">
+
+      <!-- Search Icon -->
+      <button type="button" aria-label="Search" class="text-[#2D1B14] hover:text-[#98745F]">
+        <svg xmlns="http://www.w3.org/2000/svg"
+          width="38" height="38" viewBox="0 0 24 24"
+          fill="none" stroke="currentColor"
+          stroke-width="2.5" stroke-linecap="round">
+          <circle cx="11" cy="11" r="7.5"/>
+          <path d="m20 20-4-4"/>
+        </svg>
+      </button>
+
+      <!-- Account Icon -->
+      <button type="button" aria-label="Account" class="text-[#2D1B14] hover:text-[#98745F]">
+        <svg xmlns="http://www.w3.org/2000/svg"
+          width="36" height="38" viewBox="0 0 24 24"
+          fill="none" stroke="currentColor"
+          stroke-width="2.5" stroke-linecap="round">
+          <circle cx="12" cy="7" r="3.5"/>
+          <path d="M5 21v-2a7 7 0 0 1 14 0v2"/>
+        </svg>
+      </button>
+
+      <!-- Sign Up Button -->
+      <a href="#signup"
+        class="rounded-xl bg-[#2D1B14] px-10 py-5 text-[25px] font-semibold text-white hover:bg-[#51372B] transition">
+        Sign up
+      </a>
+
+    </div>
+  </div>
+</header>
 
   <main>
 
