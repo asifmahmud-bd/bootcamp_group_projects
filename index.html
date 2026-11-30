@@ -128,35 +128,64 @@
 
   <main>
 
-    <!-- ===== Hero ===== -->
-    <section id="hero">
-      <h1>Find Your Dream Home</h1>
-      <p>Explore our curated selection of exquisite properties meticulously tailored to your unique dream home vision</p>
-      <a href="#">Sign up</a>
-      <img src="images/hero-house.png" alt="Modern multi-storey house">
-    </section>
+<!-- ===== Hero ===== -->
+<section id="hero" class="bg-brand-light mx-[calc(50%-50vw)]">
+  <div class="relative max-w-page mx-auto px-6 grid gap-4 md:grid-cols-2 md:min-h-[582px]">
+    <div class="relative z-10 flex flex-col justify-center gap-4">
+      <h1 class="text-[clamp(44px,6vw,68px)] font-extrabold text-brand leading-none ">Find Your Dream Home</h1>
+      <p class="leading-6 max-w-[350px]">Explore our curated selection of exquisite properties meticulously tailored to your unique dream home vision</p>
+     <a href="#" class="self-start mt-4 rounded-lg bg-brand px-13 py-[18px] text-lg font-semibold leading-none text-white hover:opacity-90">Sign up</a>
+    </div>
+      <img class="w-full mt-8 md:mt-0 md:absolute md:z-1 md:right-0 md:top-[10px] md:w-[65%] md:max-w-[700px]" src="assets/images/hero-house.png" alt="Modern multi-storey house">
+  </div>
+</section>
 
-    <!-- ===== Property search ===== -->
-    <section id="search">
-      <form>
-        <label for="location">Location</label>
-        <select id="location" name="location">
-          <option value="">Location</option>
-        </select>
 
-        <label for="type">Type</label>
-        <select id="type" name="type">
-          <option value="">Type</option>
-        </select>
+<!-- ===== Property search ===== -->
+<section id="search" class="relative z-20 -mt-16 px-6">
+  <form class="mx-auto max-w-[1070px] rounded-[18px] bg-brand-soft p-6 shadow-[0_10px_30px_rgba(43,27,18,0.15)]
+               grid gap-4 md:flex md:items-center md:gap-6 md:px-8 md:py-[51px]">
 
-        <label for="price">Price Range</label>
-        <select id="price" name="price">
-          <option value="">Price Range</option>
-        </select>
+    <div class="relative md:flex-1">
+      <label for="location" class="sr-only">Location</label>
+      <select id="location" name="location"
+              class="w-full appearance-none rounded-lg bg-field py-[18px] pl-4 pr-12 text-lg font-bold leading-none text-text-muted">
+        <option value="">Location</option>
+      </select>
+      <svg class="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2" width="22" height="22" viewBox="0 0 24 24" fill="#695346" aria-hidden="true">
+        <path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/>
+      </svg>
+    </div>
 
-        <button type="submit">Sign up</button>
-      </form>
-    </section>
+    <div class="relative md:flex-1">
+      <label for="type" class="sr-only">Type</label>
+      <select id="type" name="type"
+              class="w-full appearance-none rounded-lg bg-field py-[18px] pl-4 pr-12 text-lg font-bold leading-none text-text-muted">
+        <option value="">Type</option>
+      </select>
+      <svg class="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2" width="22" height="22" viewBox="0 0 24 24" fill="#695346" aria-hidden="true">
+        <path d="M12 3 2 12h3v8h5v-6h4v6h5v-8h3z"/>
+      </svg>
+    </div>
+
+    <div class="relative md:flex-1">
+      <label for="price" class="sr-only">Price Range</label>
+      <select id="price" name="price"
+              class="w-full appearance-none rounded-lg bg-field py-[18px] pl-4 pr-12 text-lg font-bold leading-none text-text-muted">
+        <option value="">Price Range</option>
+      </select>
+      <svg class="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="10" fill="#695346"/>
+        <text x="12" y="16.5" text-anchor="middle" font-size="13" font-weight="700" fill="#fbf5f1">$</text>
+      </svg>
+    </div>
+
+    <button type="submit"
+            class="rounded-lg bg-brand px-10 py-[18px] text-lg font-semibold leading-none text-white hover:opacity-90">
+      Search
+    </button>
+  </form>
+</section>
 
     <!-- ===== About + stats ===== -->
     <section id="about" class="grid grid-cols-1 items-center gap-10 md:grid-cols-2">
@@ -287,60 +316,116 @@
           </article>
      </section>
 
-    <!-- ===== Testimonials ===== -->
-    <section id="testimonials">
-      <h2>What People Say About Dwello</h2>
+<!-- ===== Testimonials ===== -->
+<section id="testimonials" class="mx-[calc(50%-50vw)] bg-brand-light py-18">
+  <div class="max-w-page mx-auto px-6">
+    <h2 class="mx-auto mb-16 max-w-[460px] text-center text-3xl md:text-[40px] font-extrabold leading-[1.4] text-text">
+      What People Say About Dwello
+    </h2>
 
-      <article>
-        <img src="images/testimonial-cover-sarah.jpg" alt="">
-        <img src="images/avatar-sarah-nguyen.jpg" alt="Sarah Nguyen">
-        <h3>Sarah Nguyen</h3>
-        <p>San Francisco</p>
-        <p>Rating: 5.0</p>
-        <blockquote>
+    <div class="mx-auto grid max-w-[420px] gap-10 md:max-w-none md:grid-cols-3 md:gap-[43px]">
+
+      <article class="overflow-hidden rounded-[18px] bg-brand-soft pb-8">
+        <img class="h-[169px] w-full object-cover" src="assets/images/testimonial-cover-sarah.jpg" alt="">
+        <div class="flex items-center gap-3 px-6 pt-7 pb-4">
+          <img class="size-[58px] rounded-full object-cover" src="assets/images/avatar-sarah-nguyen.jpg" alt="">
+          <div>
+            <h3 class="text-xl font-bold text-text">Sarah Nguyen</h3>
+            <p class="text-base font-semibold text-text">San Francisco</p>
+          </div>
+          <p class="ml-auto self-end flex items-center gap-1 rounded bg-white px-1.5 py-0.5 text-base font-semibold text-text"
+             aria-label="Rating: 5.0 out of 5">
+            <span class="text-xl leading-none text-star" aria-hidden="true">★</span>5.0
+          </p>
+        </div>
+        <blockquote class="px-6 text-base font-semibold leading-[1.3] text-text-body">
           <p>Dwello truly cares about their clients. They listened to my needs and preferences and helped me find the perfect home in the Bay Area. Their professionalism and attention to detail are unmatched.</p>
         </blockquote>
       </article>
 
-      <article>
-        <img src="images/testimonial-cover-michael.jpg" alt="">
-        <img src="images/avatar-michael-rodriguez.jpg" alt="Michael Rodriguez">
-        <h3>Michael Rodriguez</h3>
-        <p>San Diego</p>
-        <p>Rating: 4.5</p>
-        <blockquote>
+      <article class="overflow-hidden rounded-[18px] bg-brand-soft pb-8">
+        <img class="h-[169px] w-full object-cover" src="assets/images/testimonial-cover-michael.jpg" alt="">
+        <div class="flex items-center gap-3 px-6 pt-7 pb-4">
+          <img class="size-[58px] rounded-full object-cover" src="assets/images/avatar-michael-rodriguez.jpg" alt="">
+          <div>
+            <h3 class="text-xl font-bold text-text">Michael Rodriguez</h3>
+            <p class="text-base font-semibold text-text">San Diego</p>
+          </div>
+          <p class="ml-auto self-end flex items-center gap-1 rounded bg-white px-1.5 py-0.5 text-base font-semibold text-text"
+             aria-label="Rating: 4.5 out of 5">
+            <span class="text-xl leading-none text-star" aria-hidden="true">★</span>4.5
+          </p>
+        </div>
+        <blockquote class="px-6 text-base font-semibold leading-[1.3] text-text-body">
           <p>I had a fantastic experience working with Dwello. Their expertise and personalized service exceeded my expectations. I found my dream home quickly and smoothly. Highly recommended!</p>
         </blockquote>
       </article>
 
-      <article>
-        <img src="images/testimonial-cover-emily.jpg" alt="">
-        <img src="images/avatar-emily-johnson.jpg" alt="Emily Johnson">
-        <h3>Emily Johnson</h3>
-        <p>Los Angeles</p>
-        <p>Rating: 5.0</p>
-        <blockquote>
+      <article class="overflow-hidden rounded-[18px] bg-brand-soft pb-8">
+        <img class="h-[169px] w-full object-cover" src="assets/images/testimonial-cover-emily.jpg" alt="">
+        <div class="flex items-center gap-3 px-6 pt-7 pb-4">
+          <img class="size-[58px] rounded-full object-cover" src="assets/images/avatar-emily-johnson.jpg" alt="">
+          <div>
+            <h3 class="text-xl font-bold text-text">Emily Johnson</h3>
+            <p class="text-base font-semibold text-text">Los Angeles</p>
+          </div>
+          <p class="ml-auto self-end flex items-center gap-1 rounded bg-white px-1.5 py-0.5 text-base font-semibold text-text"
+             aria-label="Rating: 5.0 out of 5">
+            <span class="text-xl leading-none text-star" aria-hidden="true">★</span>5.0
+          </p>
+        </div>
+        <blockquote class="px-6 text-base font-semibold leading-[1.3] text-text-body">
           <p>Dwello made my dream of owning a home a reality! Their team provided exceptional support and guided me through every step of the process. I couldn't be happier with my new home!</p>
         </blockquote>
       </article>
 
-      <button type="button" aria-label="Previous testimonial">Previous</button>
-      <button type="button" aria-label="Next testimonial">Next</button>
-    </section>
+    </div>
+
+    <div class="mt-11 flex justify-center gap-9">
+      <button type="button" aria-label="Previous testimonial"
+              class="grid size-[58px] place-items-center rounded-full bg-brand text-2xl text-white hover:opacity-90">‹</button>
+      <button type="button" aria-label="Next testimonial"
+              class="grid size-[58px] place-items-center rounded-full bg-brand text-2xl text-white hover:opacity-90">›</button>
+    </div>
+  </div>
+</section>
 
     <!-- ===== Questions / Newsletter ===== -->
-    <section id="contact">
-      <h2>Do You Have Any Questions? Get Help From Us</h2>
-      <ul>
-        <li><img src="images/icon-verified.png" alt=""> Chat live with our support team</li>
-        <li><img src="images/icon-verified.png" alt=""> Browse our FAQ</li>
-      </ul>
-      <form>
-        <label for="email"><img src="images/icon-email.png" alt=""> Email</label>
-        <input type="email" id="email" name="email" placeholder="Enter your email address...">
-        <button type="submit">Submit</button>
-      </form>
-    </section>
+<section id="contact" class="py-18 text-center">
+  <h2 class="mx-auto max-w-[666px] text-3xl md:text-[40px] font-extrabold leading-[1.4] text-text">
+    Do You Have Any Questions? Get Help From Us
+  </h2>
+
+  <ul class="mt-8 mb-16 flex flex-col items-center gap-4 md:flex-row md:justify-center md:gap-16">
+    <li>
+      <a href="#" class="flex items-center gap-2 text-lg font-bold text-text-soft hover:underline">
+        <img class="size-[26px]" src="assets/images/icon-verified.png" alt="">
+        Chat live with our support team
+      </a>
+    </li>
+    <li>
+      <a href="#" class="flex items-center gap-2 text-lg font-bold text-text-soft hover:underline">
+        <img class="size-[26px]" src="assets/images/icon-verified.png" alt="">
+        Browse our FAQ
+      </a>
+    </li>
+  </ul>
+
+  <form class="mx-auto flex max-w-[681px] flex-col gap-4 sm:flex-row sm:gap-5">
+    <label for="email" class="sr-only">Email address</label>
+    <div class="flex flex-1 items-center gap-2 rounded-lg bg-brand-soft px-6 shadow-[0_10px_30px_rgba(43,27,18,0.15)]
+                focus-within:ring-2 focus-within:ring-brand">
+      <img class="size-6" src="assets/images/icon-email.png" alt="">
+      <input id="email" name="email" type="email" required placeholder="Enter your email address..."
+             class="w-full bg-transparent py-[18px] text-lg font-semibold leading-none text-text-soft placeholder:text-text-soft focus:outline-none">
+    </div>
+    <button type="submit"
+            class="rounded-lg bg-brand px-11 py-[18px] text-lg font-semibold leading-none text-white hover:opacity-90">
+      Submit
+    </button>
+  </form>
+</section>
+
 
   </main>
 
