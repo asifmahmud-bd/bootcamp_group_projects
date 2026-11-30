@@ -191,9 +191,9 @@
     <section id="about" class="grid grid-cols-1 items-center gap-10 md:grid-cols-2">
       <img src="./assets/images/about-house-exterior.jpg" alt="Luxury home exterior, side view" class="h-full w-full rounded-xl object-cover">
 
-      <div>
+      <div class="text-(--color-text)">
         <h2 class="text-3xl font-bold">We Help You To Find Your Dream Home</h2>
-        <p class="mt-4 text-[var(--color-text)]">
+        <p class="mt-4">
           From cozy cottages to luxurious estates, our dedicated team guides you through every step
           of the journey, ensuring your dream home becomes a reality.
         </p>
@@ -336,13 +336,13 @@
                <p class="md:col-span-2 flex items-center gap-2 pt-3 text-2xl">
                     <img src="./assets/images/icon-location.png" class="h-6 w-6" alt=""> San Francisco, California
                </p>
-               <ul class="col-span-full flex items-center gap-2 pt-3 text-[var(--color-text-muted)]">
+               <ul class="col-span-full flex items-center gap-2 pt-3 text-(--color-text-muted)">
                     <li class="flex items-center gap-2">
-                         <img src="./assets/images/icon-rooms.png" class="h-6 w-6 bg-[var(--color-brand-light)]" alt="">
+                         <img src="./assets/images/icon-rooms.png" class="h-6 w-6 bg-(--color-brand-light)" alt="">
                          4 Rooms
                     </li>
                     <li class="flex items-center gap-2">
-                         <img src="./assets/images/icon-size.png" class="h-6 w-6 bg-[var(--color-brand-light)]" alt="">
+                         <img src="./assets/images/icon-size.png" class="h-6 w-6 bg-(--color-brand-light)" alt="">
                          3,500 sq ft
                     </li>
                </ul>
@@ -359,13 +359,13 @@
                <p class="md:col-span-2 flex items-center gap-2 pt-3 text-2xl">
                     <img src="./assets/images/icon-location.png" class="h-6 w-6" alt="">Beverly Hills, California
                </p>
-               <ul class="col-span-full flex items-center pt-3 gap-2 text-[var(--color-text-muted)]">
+               <ul class="col-span-full flex items-center pt-3 gap-2 text-(--color-text-muted)">
                     <li class="flex items-center gap-2">
-                         <img src="./assets/images/icon-rooms.png" class="h-6 w-6 bg-[var(--color-brand-light)]" alt="">
+                         <img src="./assets/images/icon-rooms.png" class="h-6 w-6 bg-(--color-brand-light)" alt="">
                          3 Rooms
                     </li>
                     <li class="flex items-center gap-2">
-                         <img src="./assets/images/icon-size.png" class="h-6 w-6 bg-[var(--color-brand-light)]" alt="">
+                         <img src="./assets/images/icon-size.png" class="h-6 w-6 bg-(--color-brand-light)" alt="">
                          1,500 sq ft
                     </li>
                </ul>
@@ -382,13 +382,13 @@
                <p class="md:col-span-2 flex items-center gap-2 pt-3 text-2xl">
                     <img src="./assets/images/icon-location.png" class="h-6 w-6" alt=""> Palo Alto, California
                </p>
-               <ul class="col-span-full flex items-center pt-3 gap-2 text-[var(--color-text-muted)]">
+               <ul class="col-span-full flex items-center pt-3 gap-2 text-(--color-text-muted)">
                     <li class="flex items-center gap-2">
-                         <img src="./assets/images/icon-rooms.png" class="h-6 w-6 bg-[var(--color-brand-light)]" alt="">
+                         <img src="./assets/images/icon-rooms.png" class="h-6 w-6 bg-(--color-brand-light)" alt="">
                          6 Rooms
                     </li>
                     <li class="flex items-center gap-2">
-                         <img src="./assets/images/icon-size.png" class="h-6 w-6 bg-[var(--color-brand-light)]" alt="">
+                         <img src="./assets/images/icon-size.png" class="h-6 w-6 bg-(--color-brand-light)" alt="">
                          4,000 sq ft
                     </li>
                </ul>
@@ -515,13 +515,15 @@
   </main>
 
   <!-- ===== Footer ===== -->
-  <footer id="footer">
-    <a href="#">Dwello</a>
-    <p>Bringing you closer to your dream home, one click at a time.</p>
+  <footer id="footer" class="w-full grid grid-cols-1 gap-2 p-2 md:grid-cols-5 items-start bg-(--color-brand-soft) text-(--color-text)">
+    <div>
+      <a href="#"><img src="./assets/images/logo.png" alt="Dwello"/></a>
+      <p class="mt-2 text-(--color-text-muted)">Bringing you closer to your dream home, one click at a time.</p>
+    </div>
 
-    <nav aria-label="About">
-      <h4>About</h4>
-      <ul>
+    <nav aria-label="About" class="space-y-2">
+      <h4 class="text-xl">About</h4>
+      <ul class="text-(--color-text-muted)">
         <li><a href="#">Our Story</a></li>
         <li><a href="#">Careers</a></li>
         <li><a href="#">Our Team</a></li>
@@ -529,9 +531,9 @@
       </ul>
     </nav>
 
-    <nav aria-label="Support">
-      <h4>Support</h4>
-      <ul>
+    <nav aria-label="Support" class="space-y-2">
+      <h4 class=" text-xl">Support</h4>
+      <ul class="text-(--color-text-muted)">
         <li><a href="#">FAQ</a></li>
         <li><a href="#">Contact Us</a></li>
         <li><a href="#">Help Center</a></li>
@@ -539,21 +541,21 @@
       </ul>
     </nav>
 
-    <nav aria-label="Find Us">
-      <h4>Find Us</h4>
-      <ul>
+    <nav aria-label="Find Us" class="space-y-2">
+      <h4 class=" text-xl">Find Us</h4>
+      <ul class="text-(--color-text-muted)">
         <li><a href="#">Events</a></li>
         <li><a href="#">Locations</a></li>
         <li><a href="#">Newsletter</a></li>
       </ul>
     </nav>
 
-    <nav aria-label="Our Social">
-      <h4>Our Social</h4>
-      <ul>
-        <li><a href="#">Instagram</a></li>
-        <li><a href="#">Facebook</a></li>
-        <li><a href="#">Twitter (x)</a></li>
+    <nav aria-label="Our Social" class="space-y-2">
+      <h4 class=" text-xl">Our Social</h4>
+      <ul class="text-(--color-text-muted)">
+        <li class="flex"><img src="./assets/images/icon-instagram.png" alt="" /><a href="#">Instagram</a></li>
+        <li class="flex"><img src="./assets/images/icon-facebook.png" alt="" /><a href="#">Facebook</a></li>
+        <li class="flex"><img src="./assets/images/icon-twitterx.png" alt="" /><a href="#">Twitter (x)</a></li>
       </ul>
     </nav>
   </footer>
