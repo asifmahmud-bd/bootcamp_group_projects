@@ -478,13 +478,15 @@
   </main>
 
   <!-- ===== Footer ===== -->
-  <footer id="footer">
-    <a href="#">Dwello</a>
-    <p>Bringing you closer to your dream home, one click at a time.</p>
+  <footer id="footer" class="w-full grid grid-cols-1 gap-2 p-2 md:grid-cols-5 items-start bg-(--color-brand-soft) text-(--color-text)">
+    <div>
+      <a href="#"><img src="./assets/images/logo.png" alt="Dwello"/></a>
+      <p class="mt-2 text-(--color-text-muted)">Bringing you closer to your dream home, one click at a time.</p>
+    </div>
 
-    <nav aria-label="About">
-      <h4>About</h4>
-      <ul>
+    <nav aria-label="About" class="space-y-2">
+      <h4 class="text-xl">About</h4>
+      <ul class="text-(--color-text-muted)">
         <li><a href="#">Our Story</a></li>
         <li><a href="#">Careers</a></li>
         <li><a href="#">Our Team</a></li>
@@ -492,9 +494,9 @@
       </ul>
     </nav>
 
-    <nav aria-label="Support">
-      <h4>Support</h4>
-      <ul>
+    <nav aria-label="Support" class="space-y-2">
+      <h4 class=" text-xl">Support</h4>
+      <ul class="text-(--color-text-muted)">
         <li><a href="#">FAQ</a></li>
         <li><a href="#">Contact Us</a></li>
         <li><a href="#">Help Center</a></li>
@@ -502,21 +504,21 @@
       </ul>
     </nav>
 
-    <nav aria-label="Find Us">
-      <h4>Find Us</h4>
-      <ul>
+    <nav aria-label="Find Us" class="space-y-2">
+      <h4 class=" text-xl">Find Us</h4>
+      <ul class="text-(--color-text-muted)">
         <li><a href="#">Events</a></li>
         <li><a href="#">Locations</a></li>
         <li><a href="#">Newsletter</a></li>
       </ul>
     </nav>
 
-    <nav aria-label="Our Social">
-      <h4>Our Social</h4>
-      <ul>
-        <li><a href="#">Instagram</a></li>
-        <li><a href="#">Facebook</a></li>
-        <li><a href="#">Twitter (x)</a></li>
+    <nav aria-label="Our Social" class="space-y-2">
+      <h4 class=" text-xl">Our Social</h4>
+      <ul class="text-(--color-text-muted)">
+        <li class="flex"><img src="./assets/images/icon-instagram.png" alt="" /><a href="#">Instagram</a></li>
+        <li class="flex"><img src="./assets/images/icon-facebook.png" alt="" /><a href="#">Facebook</a></li>
+        <li class="flex"><img src="./assets/images/icon-twitterx.png" alt="" /><a href="#">Twitter (x)</a></li>
       </ul>
     </nav>
   </footer>
